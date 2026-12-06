@@ -1,6 +1,6 @@
 {
-  "versionCode": 325,
-  "versionName": "3.2.5",
-  "url": "https://beatles-app.gt.tc/apks/Beatles-3.2.5.apk",
-  "changelog": "• Pemisah Vokal & Instrumen lebih cepat dan akurat\n• Poster Musik Favorit dengan hapus background otomatis & stiker\n• Simpan lagu ke perangkat beserta efek Audio Style & Equalizer\n• Terjemahan lirik multi-provider & perbaikan teks mini lyrics di tema putih\n• Sistem Listener Level, peningkatan Import Spotify, & cek update otomatis\n• Ukuran aplikasi lebih kecil dan performa lebih ringan"
+  "versionCode": 350,
+  "versionName": "3.5.0",
+  "url": "https://www.mediafire.com/file/xc74ad2pg0slz4d/Beatles.apk/file",
+  "changelog": "Visual & Player (Canvas Art, Lockscreen Player khusus, navbar Liquid Glass, dan tampilan borderless), Spotify & Sinkronisasi (login, impor, sinkronisasi lintas provider, Session Backup & Restore), Listen Together Offline LAN tanpa server eksternal, Video Lirik dengan gaya Code dan Cyber Orbit HUD, serta Poster Mode 2 dengan ekspor Foto, Live Photo, dan Video MP4 (1080p/720p), AI Background Remover, animasi Wave/Flip 3D/kamera halus, pencarian lirik lebih cepat, preview audio, dan editor yang lebih ringkas."
 }
