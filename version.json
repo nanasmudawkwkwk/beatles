@@ -1,6 +1,6 @@
 {
-  "versionCode": 350,
-  "versionName": "3.5.0",
-  "url": "https://www.mediafire.com/file/xc74ad2pg0slz4d/Beatles.apk/file",
-  "changelog": "Visual & Player (Canvas Art, Lockscreen Player khusus, navbar Liquid Glass, dan tampilan borderless), Spotify & Sinkronisasi (login, impor, sinkronisasi lintas provider, Session Backup & Restore), Listen Together Offline LAN tanpa server eksternal, Video Lirik dengan gaya Code dan Cyber Orbit HUD, serta Poster Mode 2 dengan ekspor Foto, Live Photo, dan Video MP4 (1080p/720p), AI Background Remover, animasi Wave/Flip 3D/kamera halus, pencarian lirik lebih cepat, preview audio, dan editor yang lebih ringkas."
+  "versionCode": 351,
+  "versionName": "3.5.1",
+  "url": "https://beatles-app.my.id/apks/Beatles-3.5.1.apk",
+  "changelog": "Beatles Music v3.5.1\n\n- Personalization: Font Store, bahasa EN/ID, 15 ikon HD, dan 14 tema bergaya.\n- Daily Missions: Misi harian, EXP, dan sistem level 1–10.\n- Learn Chords: Pelajari chord gitar dan piano yang tersinkronisasi dengan lirik.\n- Reading Mode: Mode baca cerita dan komik, 8 server, serta rak bacaan offline.\n- Profile: Kartu Buy Me A Coffee dan desain ulang ikon Streak.\n- UI Improvements: Penyempurnaan pencarian, player gelap, dan TopBar.\n- Performance: Startup lebih cepat, transisi lebih halus, dan optimasi baterai."
 }
