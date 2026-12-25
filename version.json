@@ -1,6 +1,6 @@
 {
-  "versionCode": 351,
-  "versionName": "3.5.1",
-  "url": "https://beatles-app.my.id/apks/Beatles-3.5.1.apk",
-  "changelog": "Beatles Music v3.5.1\n\n- Personalization: Font Store, bahasa EN/ID, 15 ikon HD, dan 14 tema bergaya.\n- Daily Missions: Misi harian, EXP, dan sistem level 1–10.\n- Learn Chords: Pelajari chord gitar dan piano yang tersinkronisasi dengan lirik.\n- Reading Mode: Mode baca cerita dan komik, 8 server, serta rak bacaan offline.\n- Profile: Kartu Buy Me A Coffee dan desain ulang ikon Streak.\n- UI Improvements: Penyempurnaan pencarian, player gelap, dan TopBar.\n- Performance: Startup lebih cepat, transisi lebih halus, dan optimasi baterai."
+  "versionCode": 352,
+  "versionName": "3.5.2",
+  "url": "https://beatles-app.my.id/apks/Beatles-3.5.2.apk",
+  "changelog": "Video Lyrics Baru: Multi-App Kinetic & Google Translate 3D (10+ gaya)\n• Editor Poster & Video dark mode + audio preview & render 720p\n• BeatlesAi Offline (110 fitur, ID/EN) & Auto Reff 1 klik\n• Listen Together Online: kode 6 karakter, chat, request & sync EQ\n• Bass Booster DSP baru & Player Landscape Card 3D\n• Home Discover, Navbar Jelly & Mini Player Liquid Glass ikut tema\n• Cloud 1 device 1 akun, 13 mini-game musik, Movie HD & fix bug"
 }
